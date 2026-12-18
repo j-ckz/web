@@ -1,3 +1,3 @@
-# ://freecats.me 
+# ://ねこが大好き.コム
 
 too lazy to fill out a proper readme.md, i'll do it when i have the time.
