@@ -1,7 +1,7 @@
 function renderHeader() {
     let headerDOM = document.getElementById('titleHeader') as HTMLHeadingElement;
     let titleDOM = document.querySelector('title') as HTMLTitleElement;
-    const windowLocation = window.location.href;
+    const windowLocation = window.location.href.replace('xn--v8jcq7ho38u0oa.xn--tckwe', 'ねこが大好き.コム');
     let headerText;
 
     if (windowLocation?.includes('https')) {
